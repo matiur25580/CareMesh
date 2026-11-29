@@ -25,7 +25,7 @@
     "zod": "^4.6.7",
     "bcryptjs": "^3.0.3",
     "jsonwebtoken": "^9.0.2",
-    "express-rate-limit": "^7.5.0",
+    "express-rate-limit": "^8.7.5",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "pino": "^10.4.0",
